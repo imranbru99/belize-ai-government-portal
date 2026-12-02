@@ -1,0 +1,1002 @@
+{
+  "name": "Belize",
+  "slug": "belize",
+  "iso2": "BZ",
+  "accent": "#003E42",
+  "capital": "Belmopan",
+  "officialName": "Belize",
+  "tagline": "Belmopan files of the Briceño cabinet, from the blue economy ministry to health and wellness",
+  "population": "~410,000 (2025 estimate)",
+  "departmentsOnline": 17,
+  "languages": [
+    "English"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Education is inside the foreign-affairs portfolio, with its own minister of state",
+    "A blue economy and marine conservation ministry exists because the coast is the economy",
+    "Six districts, with the capital in Cayo, are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-health-and-wellness",
+    "ministry-of-foreign-affairs-foreign-trade-education-culture-science-and-technolo",
+    "office-of-the-prime-minister",
+    "ministry-of-natural-resources-petroleum-and-mining",
+    "ministry-of-agriculture-food-security-and-new-growth-industries",
+    "ministry-of-infrastructure-development-and-housing"
+  ],
+  "nationalFocus": "Briceño cabinet in Belmopan: health and wellness, the blue economy ministry, and the Social Security Board.",
+  "geo": {
+    "levels": [
+      "District",
+      "Town",
+      "Village"
+    ],
+    "regions": [
+      {
+        "name": "Belize District",
+        "districts": [
+          {
+            "name": "Belize City",
+            "areas": [
+              "Belize City",
+              "Ladyville"
+            ]
+          },
+          {
+            "name": "Ladyville",
+            "areas": [
+              "Ladyville",
+              "Belize City"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cayo",
+        "districts": [
+          {
+            "name": "Belmopan",
+            "areas": [
+              "Belmopan",
+              "San Ignacio"
+            ]
+          },
+          {
+            "name": "San Ignacio",
+            "areas": [
+              "San Ignacio",
+              "Belmopan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Corozal",
+        "districts": [
+          {
+            "name": "Corozal Town",
+            "areas": [
+              "Corozal Town",
+              "Sarteneja"
+            ]
+          },
+          {
+            "name": "Sarteneja",
+            "areas": [
+              "Sarteneja",
+              "Corozal Town"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Orange Walk",
+        "districts": [
+          {
+            "name": "Orange Walk Town",
+            "areas": [
+              "Orange Walk Town",
+              "San Estevan"
+            ]
+          },
+          {
+            "name": "San Estevan",
+            "areas": [
+              "San Estevan",
+              "Orange Walk Town"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stann Creek",
+        "districts": [
+          {
+            "name": "Dangriga",
+            "areas": [
+              "Dangriga",
+              "Hopkins"
+            ]
+          },
+          {
+            "name": "Hopkins",
+            "areas": [
+              "Hopkins",
+              "Dangriga"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Toledo",
+        "districts": [
+          {
+            "name": "Punta Gorda",
+            "areas": [
+              "Punta Gorda",
+              "San Antonio"
+            ]
+          },
+          {
+            "name": "San Antonio",
+            "areas": [
+              "San Antonio",
+              "Punta Gorda"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary monarchy and Commonwealth realm. The King is head of state, represented by a governor-general, and the prime minister leads the cabinet from Belmopan.",
+  "executive": "Verified 2 December 2026: King Charles III; Governor-General Froyla Tzalam; Prime Minister Johnny Briceño, who also holds finance, investment, economic transformation, civil aviation, and e-governance. Kevin Bernard holds health and wellness. Education sits inside the foreign affairs, foreign trade, culture, science, and technology portfolio.",
+  "repoDescription": "Belize portal for Johnny Briceño's Belmopan cabinet: health and wellness, the blue economy ministry, and the Social Security Board. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Belize",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health-and-wellness",
+      "name": "Ministry of Health & Wellness",
+      "description": "Kevin Bernard is minister of health and wellness. Public clinics and the Karl Heusner Memorial Hospital route are this ministry.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Public clinic card",
+          "description": "Public clinic card is filed with Ministry of Health & Wellness. Kevin Bernard is minister of health and wellness. Public clinics and the Karl Heusner Memorial Hospital route are this ministry."
+        },
+        {
+          "name": "Karl Heusner referral",
+          "description": "Karl Heusner referral is filed with Ministry of Health & Wellness. Kevin Bernard is minister of health and wellness. Public clinics and the Karl Heusner Memorial Hospital route are this ministry."
+        },
+        {
+          "name": "Vaccination record",
+          "description": "Vaccination record is filed with Ministry of Health & Wellness. Kevin Bernard is minister of health and wellness. Public clinics and the Karl Heusner Memorial Hospital route are this ministry."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Public clinic card file, so Ministry of Health & Wellness sends the applicant back.",
+        "Karl Heusner referral slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination record was issued without the stamp Ministry of Health & Wellness requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Health & Wellness will not open a Public clinic card file from a phone photo alone.",
+        "Keep the stamped receipt for Karl Heusner referral with the Belize social security card or passport until Ministry of Health & Wellness marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Public clinic card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Public clinic card",
+              "body": "Kevin Bernard is minister of health and wellness. Public clinics and the Karl Heusner Memorial Hospital route are this ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Public clinic card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Public clinic card receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-foreign-affairs-foreign-trade-education-culture-science-and-technolo",
+      "name": "Ministry of Foreign Affairs, Foreign Trade, Education, Culture, Science & Technology",
+      "description": "Education is inside this ministry, with a minister of state for education, science, and technology. Schools are not a separate cabinet row.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Government school enrolment",
+          "description": "Government school enrolment is filed with Ministry of Foreign Affairs, Foreign Trade, Education, Culture, Science & Technology. Education is inside this ministry, with a minister of state for education, science, and technology. Schools are not a separate cabinet row."
+        },
+        {
+          "name": "Exam certificate",
+          "description": "Exam certificate is filed with Ministry of Foreign Affairs, Foreign Trade, Education, Culture, Science & Technology. Education is inside this ministry, with a minister of state for education, science, and technology. Schools are not a separate cabinet row."
+        },
+        {
+          "name": "Teacher appointment",
+          "description": "Teacher appointment is filed with Ministry of Foreign Affairs, Foreign Trade, Education, Culture, Science & Technology. Education is inside this ministry, with a minister of state for education, science, and technology. Schools are not a separate cabinet row."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Government school enrolment file, so Ministry of Foreign Affairs, Foreign Trade, Education, Culture, Science & Technology sends the applicant back.",
+        "Exam certificate slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher appointment was issued without the stamp Ministry of Foreign Affairs, Foreign Trade, Education, Culture, Science & Technology requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Foreign Affairs, Foreign Trade, Education, Culture, Science & Technology will not open a Government school enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Exam certificate with the Belize social security card or passport until Ministry of Foreign Affairs, Foreign Trade, Education, Culture, Science & Technology marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Government school enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Government school enrolment",
+              "body": "Education is inside this ministry, with a minister of state for education, science, and technology. Schools are not a separate cabinet row. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Government school enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Government school enrolment receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "office-of-the-prime-minister",
+      "name": "Office of the Prime Minister",
+      "description": "Johnny Briceño holds finance, investment, economic transformation, civil aviation, and e-governance in the Office of the Prime Minister.",
+      "icon": "Landmark",
+      "accent": "#0F172A",
+      "services": [
+        {
+          "name": "Belize Tax Service return",
+          "description": "Belize Tax Service return is filed with Office of the Prime Minister. Johnny Briceño holds finance, investment, economic transformation, civil aviation, and e-governance in the Office of the Prime Minister."
+        },
+        {
+          "name": "E-governance account",
+          "description": "E-governance account is filed with Office of the Prime Minister. Johnny Briceño holds finance, investment, economic transformation, civil aviation, and e-governance in the Office of the Prime Minister."
+        },
+        {
+          "name": "Civil aviation permit query",
+          "description": "Civil aviation permit query is filed with Office of the Prime Minister. Johnny Briceño holds finance, investment, economic transformation, civil aviation, and e-governance in the Office of the Prime Minister."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Belize Tax Service return file, so Office of the Prime Minister sends the applicant back.",
+        "E-governance account slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Civil aviation permit query was issued without the stamp Office of the Prime Minister requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Office of the Prime Minister will not open a Belize Tax Service return file from a phone photo alone.",
+        "Keep the stamped receipt for E-governance account with the Belize social security card or passport until Office of the Prime Minister marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Belize Tax Service return",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Belize Tax Service return",
+              "body": "Johnny Briceño holds finance, investment, economic transformation, civil aviation, and e-governance in the Office of the Prime Minister. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Belize Tax Service return form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Belize Tax Service return receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-natural-resources-petroleum-and-mining",
+      "name": "Ministry of Natural Resources, Petroleum & Mining",
+      "description": "The deputy prime minister holds natural resources, petroleum, and mining. Residents open the file in Belmopan and must show the Belize social security card or passport.",
+      "icon": "Mountain",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Land title query",
+          "description": "Land title query is filed with Ministry of Natural Resources, Petroleum & Mining. The deputy prime minister holds natural resources, petroleum, and mining. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Petroleum licence",
+          "description": "Petroleum licence is filed with Ministry of Natural Resources, Petroleum & Mining. The deputy prime minister holds natural resources, petroleum, and mining. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Mining permit",
+          "description": "Mining permit is filed with Ministry of Natural Resources, Petroleum & Mining. The deputy prime minister holds natural resources, petroleum, and mining. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Land title query file, so Ministry of Natural Resources, Petroleum & Mining sends the applicant back.",
+        "Petroleum licence slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Mining permit was issued without the stamp Ministry of Natural Resources, Petroleum & Mining requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Natural Resources, Petroleum & Mining will not open a Land title query file from a phone photo alone.",
+        "Keep the stamped receipt for Petroleum licence with the Belize social security card or passport until Ministry of Natural Resources, Petroleum & Mining marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Land title query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Land title query",
+              "body": "The deputy prime minister holds natural resources, petroleum, and mining. Residents open the file in Belmopan and must show the Belize social security card or passport. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Land title query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Land title query receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-food-security-and-new-growth-industries",
+      "name": "Ministry of Agriculture, Food Security & New Growth Industries",
+      "description": "Agriculture, food security, and new growth industries are one minister. Residents open the file in Belmopan and must show the Belize social security card or passport.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "Farmer registration is filed with Ministry of Agriculture, Food Security & New Growth Industries. Agriculture, food security, and new growth industries are one minister. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Food import permit",
+          "description": "Food import permit is filed with Ministry of Agriculture, Food Security & New Growth Industries. Agriculture, food security, and new growth industries are one minister. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "New growth project query",
+          "description": "New growth project query is filed with Ministry of Agriculture, Food Security & New Growth Industries. Agriculture, food security, and new growth industries are one minister. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Farmer registration file, so Ministry of Agriculture, Food Security & New Growth Industries sends the applicant back.",
+        "Food import permit slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for New growth project query was issued without the stamp Ministry of Agriculture, Food Security & New Growth Industries requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Agriculture, Food Security & New Growth Industries will not open a Farmer registration file from a phone photo alone.",
+        "Keep the stamped receipt for Food import permit with the Belize social security card or passport until Ministry of Agriculture, Food Security & New Growth Industries marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Farmer registration",
+              "body": "Agriculture, food security, and new growth industries are one minister. Residents open the file in Belmopan and must show the Belize social security card or passport. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Farmer registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Farmer registration receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-infrastructure-development-and-housing",
+      "name": "Ministry of Infrastructure Development & Housing",
+      "description": "Julius Espat holds infrastructure development and housing. Residents open the file in Belmopan and must show the Belize social security card or passport.",
+      "icon": "Building2",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Housing application",
+          "description": "Housing application is filed with Ministry of Infrastructure Development & Housing. Julius Espat holds infrastructure development and housing. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Road report",
+          "description": "Road report is filed with Ministry of Infrastructure Development & Housing. Julius Espat holds infrastructure development and housing. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Building permit",
+          "description": "Building permit is filed with Ministry of Infrastructure Development & Housing. Julius Espat holds infrastructure development and housing. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Housing application file, so Ministry of Infrastructure Development & Housing sends the applicant back.",
+        "Road report slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Building permit was issued without the stamp Ministry of Infrastructure Development & Housing requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Infrastructure Development & Housing will not open a Housing application file from a phone photo alone.",
+        "Keep the stamped receipt for Road report with the Belize social security card or passport until Ministry of Infrastructure Development & Housing marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Housing application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Housing application",
+              "body": "Julius Espat holds infrastructure development and housing. Residents open the file in Belmopan and must show the Belize social security card or passport. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Housing application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Housing application receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-immigration-labour-and-governance",
+      "name": "Ministry of Immigration, Labour & Governance",
+      "description": "Kareem Musa holds immigration, labour, and governance. Passports and work permits start here.",
+      "icon": "Users",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Belize passport application",
+          "description": "Belize passport application is filed with Ministry of Immigration, Labour & Governance. Kareem Musa holds immigration, labour, and governance. Passports and work permits start here."
+        },
+        {
+          "name": "Work permit",
+          "description": "Work permit is filed with Ministry of Immigration, Labour & Governance. Kareem Musa holds immigration, labour, and governance. Passports and work permits start here."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Labour complaint is filed with Ministry of Immigration, Labour & Governance. Kareem Musa holds immigration, labour, and governance. Passports and work permits start here."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Belize passport application file, so Ministry of Immigration, Labour & Governance sends the applicant back.",
+        "Work permit slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Labour complaint was issued without the stamp Ministry of Immigration, Labour & Governance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Immigration, Labour & Governance will not open a Belize passport application file from a phone photo alone.",
+        "Keep the stamped receipt for Work permit with the Belize social security card or passport until Ministry of Immigration, Labour & Governance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Belize passport application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Belize passport application",
+              "body": "Kareem Musa holds immigration, labour, and governance. Passports and work permits start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Belize passport application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Belize passport application receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-tourism-youth-sports-and-diaspora-relations",
+      "name": "Ministry of Tourism, Youth, Sports & Diaspora Relations",
+      "description": "Anthony Mahler holds tourism, youth, sports, and diaspora relations. Residents open the file in Belmopan and must show the Belize social security card or passport.",
+      "icon": "Plane",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "Hotel licence",
+          "description": "Hotel licence is filed with Ministry of Tourism, Youth, Sports & Diaspora Relations. Anthony Mahler holds tourism, youth, sports, and diaspora relations. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Diaspora registration",
+          "description": "Diaspora registration is filed with Ministry of Tourism, Youth, Sports & Diaspora Relations. Anthony Mahler holds tourism, youth, sports, and diaspora relations. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Youth programme",
+          "description": "Youth programme is filed with Ministry of Tourism, Youth, Sports & Diaspora Relations. Anthony Mahler holds tourism, youth, sports, and diaspora relations. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Hotel licence file, so Ministry of Tourism, Youth, Sports & Diaspora Relations sends the applicant back.",
+        "Diaspora registration slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Youth programme was issued without the stamp Ministry of Tourism, Youth, Sports & Diaspora Relations requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Tourism, Youth, Sports & Diaspora Relations will not open a Hotel licence file from a phone photo alone.",
+        "Keep the stamped receipt for Diaspora registration with the Belize social security card or passport until Ministry of Tourism, Youth, Sports & Diaspora Relations marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hotel licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Hotel licence",
+              "body": "Anthony Mahler holds tourism, youth, sports, and diaspora relations. Residents open the file in Belmopan and must show the Belize social security card or passport. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Hotel licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Hotel licence receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-sustainable-development-climate-change-and-solid-waste-management",
+      "name": "Ministry of Sustainable Development, Climate Change & Solid Waste Management",
+      "description": "Orlando Habet holds sustainable development, climate change, and solid waste. Residents open the file in Belmopan and must show the Belize social security card or passport.",
+      "icon": "Leaf",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Environmental compliance",
+          "description": "Environmental compliance is filed with Ministry of Sustainable Development, Climate Change & Solid Waste Management. Orlando Habet holds sustainable development, climate change, and solid waste. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Solid waste complaint",
+          "description": "Solid waste complaint is filed with Ministry of Sustainable Development, Climate Change & Solid Waste Management. Orlando Habet holds sustainable development, climate change, and solid waste. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Climate project query",
+          "description": "Climate project query is filed with Ministry of Sustainable Development, Climate Change & Solid Waste Management. Orlando Habet holds sustainable development, climate change, and solid waste. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Environmental compliance file, so Ministry of Sustainable Development, Climate Change & Solid Waste Management sends the applicant back.",
+        "Solid waste complaint slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Climate project query was issued without the stamp Ministry of Sustainable Development, Climate Change & Solid Waste Management requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Sustainable Development, Climate Change & Solid Waste Management will not open a Environmental compliance file from a phone photo alone.",
+        "Keep the stamped receipt for Solid waste complaint with the Belize social security card or passport until Ministry of Sustainable Development, Climate Change & Solid Waste Management marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental compliance",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Environmental compliance",
+              "body": "Orlando Habet holds sustainable development, climate change, and solid waste. Residents open the file in Belmopan and must show the Belize social security card or passport. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Environmental compliance form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Environmental compliance receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-public-utilities-and-logistics",
+      "name": "Ministry of Public Utilities and Logistics",
+      "description": "Michel Chebat holds public utilities and logistics. Electricity and water accounts sit with this portfolio.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Electricity account",
+          "description": "Electricity account is filed with Ministry of Public Utilities and Logistics. Michel Chebat holds public utilities and logistics. Electricity and water accounts sit with this portfolio."
+        },
+        {
+          "name": "Water connection",
+          "description": "Water connection is filed with Ministry of Public Utilities and Logistics. Michel Chebat holds public utilities and logistics. Electricity and water accounts sit with this portfolio."
+        },
+        {
+          "name": "Logistics permit",
+          "description": "Logistics permit is filed with Ministry of Public Utilities and Logistics. Michel Chebat holds public utilities and logistics. Electricity and water accounts sit with this portfolio."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Electricity account file, so Ministry of Public Utilities and Logistics sends the applicant back.",
+        "Water connection slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Logistics permit was issued without the stamp Ministry of Public Utilities and Logistics requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Public Utilities and Logistics will not open a Electricity account file from a phone photo alone.",
+        "Keep the stamped receipt for Water connection with the Belize social security card or passport until Ministry of Public Utilities and Logistics marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity account",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Electricity account",
+              "body": "Michel Chebat holds public utilities and logistics. Electricity and water accounts sit with this portfolio. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Electricity account form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Electricity account receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-public-service-and-disaster-risk-management",
+      "name": "Ministry of Public Service & Disaster Risk Management",
+      "description": "Henry Charles Usher holds the public service and disaster risk management. Residents open the file in Belmopan and must show the Belize social security card or passport.",
+      "icon": "Shield",
+      "accent": "#B91C1C",
+      "services": [
+        {
+          "name": "Public service record",
+          "description": "Public service record is filed with Ministry of Public Service & Disaster Risk Management. Henry Charles Usher holds the public service and disaster risk management. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Disaster report",
+          "description": "Disaster report is filed with Ministry of Public Service & Disaster Risk Management. Henry Charles Usher holds the public service and disaster risk management. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Hurricane shelter list",
+          "description": "Hurricane shelter list is filed with Ministry of Public Service & Disaster Risk Management. Henry Charles Usher holds the public service and disaster risk management. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Public service record file, so Ministry of Public Service & Disaster Risk Management sends the applicant back.",
+        "Disaster report slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Hurricane shelter list was issued without the stamp Ministry of Public Service & Disaster Risk Management requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Public Service & Disaster Risk Management will not open a Public service record file from a phone photo alone.",
+        "Keep the stamped receipt for Disaster report with the Belize social security card or passport until Ministry of Public Service & Disaster Risk Management marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Public service record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Public service record",
+              "body": "Henry Charles Usher holds the public service and disaster risk management. Residents open the file in Belmopan and must show the Belize social security card or passport. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Public service record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Public service record receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-home-affairs-and-enterprise",
+      "name": "Ministry of Home Affairs & Enterprise",
+      "description": "Oscar Mira holds home affairs and enterprise. Residents open the file in Belmopan and must show the Belize social security card or passport.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Police record",
+          "description": "Police record is filed with Ministry of Home Affairs & Enterprise. Oscar Mira holds home affairs and enterprise. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Enterprise registration",
+          "description": "Enterprise registration is filed with Ministry of Home Affairs & Enterprise. Oscar Mira holds home affairs and enterprise. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Home affairs clearance",
+          "description": "Home affairs clearance is filed with Ministry of Home Affairs & Enterprise. Oscar Mira holds home affairs and enterprise. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Police record file, so Ministry of Home Affairs & Enterprise sends the applicant back.",
+        "Enterprise registration slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Home affairs clearance was issued without the stamp Ministry of Home Affairs & Enterprise requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Home Affairs & Enterprise will not open a Police record file from a phone photo alone.",
+        "Keep the stamped receipt for Enterprise registration with the Belize social security card or passport until Ministry of Home Affairs & Enterprise marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Police record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Police record",
+              "body": "Oscar Mira holds home affairs and enterprise. Residents open the file in Belmopan and must show the Belize social security card or passport. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Police record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Police record receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-rural-transformation-community-development-and-local-government",
+      "name": "Ministry of Rural Transformation, Community Development & Local Government",
+      "description": "Oscar Requena holds rural transformation, community development, and local government.",
+      "icon": "Home",
+      "accent": "#9F1239",
+      "services": [
+        {
+          "name": "Village council certificate",
+          "description": "Village council certificate is filed with Ministry of Rural Transformation, Community Development & Local Government. Oscar Requena holds rural transformation, community development, and local government."
+        },
+        {
+          "name": "Community project file",
+          "description": "Community project file is filed with Ministry of Rural Transformation, Community Development & Local Government. Oscar Requena holds rural transformation, community development, and local government."
+        },
+        {
+          "name": "Rural grant",
+          "description": "Rural grant is filed with Ministry of Rural Transformation, Community Development & Local Government. Oscar Requena holds rural transformation, community development, and local government."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Village council certificate file, so Ministry of Rural Transformation, Community Development & Local Government sends the applicant back.",
+        "Community project file slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Rural grant was issued without the stamp Ministry of Rural Transformation, Community Development & Local Government requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Rural Transformation, Community Development & Local Government will not open a Village council certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Community project file with the Belize social security card or passport until Ministry of Rural Transformation, Community Development & Local Government marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Village council certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Village council certificate",
+              "body": "Oscar Requena holds rural transformation, community development, and local government. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Village council certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Village council certificate receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-blue-economy-and-marine-conservation",
+      "name": "Ministry of Blue Economy & Marine Conservation",
+      "description": "Andre Perez holds the blue economy and marine conservation, a portfolio that exists because fishing and the reef are national files.",
+      "icon": "Fish",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Fishing licence",
+          "description": "Fishing licence is filed with Ministry of Blue Economy & Marine Conservation. Andre Perez holds the blue economy and marine conservation, a portfolio that exists because fishing and the reef are national files."
+        },
+        {
+          "name": "Marine conservation permit",
+          "description": "Marine conservation permit is filed with Ministry of Blue Economy & Marine Conservation. Andre Perez holds the blue economy and marine conservation, a portfolio that exists because fishing and the reef are national files."
+        },
+        {
+          "name": "Blue economy project query",
+          "description": "Blue economy project query is filed with Ministry of Blue Economy & Marine Conservation. Andre Perez holds the blue economy and marine conservation, a portfolio that exists because fishing and the reef are national files."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Fishing licence file, so Ministry of Blue Economy & Marine Conservation sends the applicant back.",
+        "Marine conservation permit slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Blue economy project query was issued without the stamp Ministry of Blue Economy & Marine Conservation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Blue Economy & Marine Conservation will not open a Fishing licence file from a phone photo alone.",
+        "Keep the stamped receipt for Marine conservation permit with the Belize social security card or passport until Ministry of Blue Economy & Marine Conservation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fishing licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Fishing licence",
+              "body": "Andre Perez holds the blue economy and marine conservation, a portfolio that exists because fishing and the reef are national files. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Fishing licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Fishing licence receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-indigenous-constitution-and-religious-affairs-and-transport",
+      "name": "Ministry of Indigenous, Constitution & Religious Affairs & Transport",
+      "description": "Louis Zabaneh holds indigenous affairs, constitutional and religious affairs, and transport in one portfolio.",
+      "icon": "Bus",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Transport permit",
+          "description": "Transport permit is filed with Ministry of Indigenous, Constitution & Religious Affairs & Transport. Louis Zabaneh holds indigenous affairs, constitutional and religious affairs, and transport in one portfolio."
+        },
+        {
+          "name": "Indigenous community certificate",
+          "description": "Indigenous community certificate is filed with Ministry of Indigenous, Constitution & Religious Affairs & Transport. Louis Zabaneh holds indigenous affairs, constitutional and religious affairs, and transport in one portfolio."
+        },
+        {
+          "name": "Religious registration",
+          "description": "Religious registration is filed with Ministry of Indigenous, Constitution & Religious Affairs & Transport. Louis Zabaneh holds indigenous affairs, constitutional and religious affairs, and transport in one portfolio."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Transport permit file, so Ministry of Indigenous, Constitution & Religious Affairs & Transport sends the applicant back.",
+        "Indigenous community certificate slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Religious registration was issued without the stamp Ministry of Indigenous, Constitution & Religious Affairs & Transport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Indigenous, Constitution & Religious Affairs & Transport will not open a Transport permit file from a phone photo alone.",
+        "Keep the stamped receipt for Indigenous community certificate with the Belize social security card or passport until Ministry of Indigenous, Constitution & Religious Affairs & Transport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Transport permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Transport permit",
+              "body": "Louis Zabaneh holds indigenous affairs, constitutional and religious affairs, and transport in one portfolio. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Transport permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Transport permit receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-national-defence-and-border-security",
+      "name": "Ministry of National Defence & Border Security",
+      "description": "Florencio Marin Jr. holds national defence and border security. Residents open the file in Belmopan and must show the Belize social security card or passport.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Border pass query",
+          "description": "Border pass query is filed with Ministry of National Defence & Border Security. Florencio Marin Jr. holds national defence and border security. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry of National Defence & Border Security. Florencio Marin Jr. holds national defence and border security. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        },
+        {
+          "name": "Service certificate",
+          "description": "Service certificate is filed with Ministry of National Defence & Border Security. Florencio Marin Jr. holds national defence and border security. Residents open the file in Belmopan and must show the Belize social security card or passport."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Border pass query file, so Ministry of National Defence & Border Security sends the applicant back.",
+        "Defence clearance slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Service certificate was issued without the stamp Ministry of National Defence & Border Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of National Defence & Border Security will not open a Border pass query file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the Belize social security card or passport until Ministry of National Defence & Border Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Border pass query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Border pass query",
+              "body": "Florencio Marin Jr. holds national defence and border security. Residents open the file in Belmopan and must show the Belize social security card or passport. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Border pass query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Border pass query receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-human-development-family-support-and-gender-affairs",
+      "name": "Ministry of Human Development, Family Support & Gender Affairs",
+      "description": "Thea Ramirez holds human development, family support, and gender affairs. Social Security Board claims are coordinated with this social desk.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Social Security Board claim",
+          "description": "Social Security Board claim is filed with Ministry of Human Development, Family Support & Gender Affairs. Thea Ramirez holds human development, family support, and gender affairs. Social Security Board claims are coordinated with this social desk."
+        },
+        {
+          "name": "Family support file",
+          "description": "Family support file is filed with Ministry of Human Development, Family Support & Gender Affairs. Thea Ramirez holds human development, family support, and gender affairs. Social Security Board claims are coordinated with this social desk."
+        },
+        {
+          "name": "Gender affairs referral",
+          "description": "Gender affairs referral is filed with Ministry of Human Development, Family Support & Gender Affairs. Thea Ramirez holds human development, family support, and gender affairs. Social Security Board claims are coordinated with this social desk."
+        }
+      ],
+      "commonIssues": [
+        "The Belize social security card or passport spelling does not match the Social Security Board claim file, so Ministry of Human Development, Family Support & Gender Affairs sends the applicant back.",
+        "Family support file slots in Belmopan fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Gender affairs referral was issued without the stamp Ministry of Human Development, Family Support & Gender Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Belize social security card or passport. Ministry of Human Development, Family Support & Gender Affairs will not open a Social Security Board claim file from a phone photo alone.",
+        "Keep the stamped receipt for Family support file with the Belize social security card or passport until Ministry of Human Development, Family Support & Gender Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social Security Board claim",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Social Security Board claim",
+              "body": "Thea Ramirez holds human development, family support, and gender affairs. Social Security Board claims are coordinated with this social desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Belize social security card or passport to the form",
+              "body": "The name and number on the Belize social security card or passport must match the Social Security Board claim form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Social Security Board claim receipt before you leave Belmopan. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
